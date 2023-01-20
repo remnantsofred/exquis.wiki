@@ -2,7 +2,7 @@ Welcome to the exquis wiki!
 
 # Exquis Design Documents
 
-[Exquis Live]() coming soon!
+[Exquis Live](https://exquis.onrender.com/) 
 
 * [Background and Overview](background-and-overview)
 * [Functionality and MVP](functionality-and-MVP)
